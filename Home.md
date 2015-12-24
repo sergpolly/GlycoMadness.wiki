@@ -1,6 +1,8 @@
-Welcome to the GlycoMadness wiki!
+# Welcome to the GlycoMadness wiki!
 
-Notes regarding the dataset features.
+## Notes regarding the dataset features.
+
+### Peptide sequence ambiguity. 
 MS detects short peptide and then maps them to some existing proteome database of your choice.
 This creates ambiguity issues: the very same peptide can be acknowledged by multiple protein id-s.
 This situation is handled graciously for the most part, yielding a single data-entry for a given peptide, but with multiple UNIPROT id-s itemized in a comma separated list in a column named "Protein accession numbers".
