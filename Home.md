@@ -1,4 +1,4 @@
-# Welcome to the GlycoMadness wiki!
+# GlycoWiki!
 
 ## Notes regarding the dataset features.
 
