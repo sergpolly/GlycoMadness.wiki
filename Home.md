@@ -1,4 +1,4 @@
-# GlycoWiki!
+# GlycoWiki
 
 ## Notes regarding the dataset features.
 
