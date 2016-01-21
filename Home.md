@@ -24,23 +24,23 @@ TODO:
 See following example from `new_output_large_121515` - `dat.iloc[61]`.
 
 
-gsites                                                                NYT(1)
-pept                                                        (P)MNYTESSPLR(S)
-peptide_start                                                              0
-all_uids                                               sp|Q8NE79|POPD1_HUMAN
-prot_seq                   MNYTESSPLRESTAIGFTPELESIIPVPSNKTTCENWREIHHLVFH...
-protlen                                                                  360
-uid_max                                                               Q8NE79
-prot_name                  sp|Q8NE79|POPD1_HUMAN Blood vessel epicardial ...
-uniq_pept_count                                                            1
-pept_probab                                                            99.7%
-gsites_predicted                                              NYT(1),NKT(29)
-gsites_predicted_number                                                    2
-gsite_start                                                                1
-gsites_AA1_N                                                               N
-gsites_AA2_XbutP                                                           Y
-gsites_AA3_TS                                                              T
-Name: 61, dtype: object
+`gsites                                                                NYT(1)`
+`pept                                                        (P)MNYTESSPLR(S)`
+`peptide_start                                                              0`
+`all_uids                                               sp|Q8NE79|POPD1_HUMAN`
+`prot_seq                   MNYTESSPLRESTAIGFTPELESIIPVPSNKTTCENWREIHHLVFH...`
+`protlen                                                                  360`
+`uid_max                                                               Q8NE79`
+`prot_name                  sp|Q8NE79|POPD1_HUMAN Blood vessel epicardial ...`
+`uniq_pept_count                                                            1`
+`pept_probab                                                            99.7%`
+`gsites_predicted                                              NYT(1),NKT(29)`
+`gsites_predicted_number                                                    2`
+`gsite_start                                                                1`
+`gsites_AA1_N                                                               N`
+`gsites_AA2_XbutP                                                           Y`
+`gsites_AA3_TS                                                              T`
+`Name: 61, dtype: object`
 
 
 
