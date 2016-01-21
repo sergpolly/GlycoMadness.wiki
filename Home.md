@@ -15,3 +15,6 @@ Because peptide sequences are the best candidates to become unique identifier fo
 
 `gsites_catalog.py` takes `uniq_peptides_catalog.sv` file and extracts all detected glycol-sites from the spectrum. This script then reorder the table, so that Gsites become unique identifiers, and their peptides of origin are enumerated for each of them. Predicted Gsites are provided as well. The resulting file is `gsites_antology.csv`.
 
+
+See `pipeline.sh` to get the idea of the pipeline.
+
